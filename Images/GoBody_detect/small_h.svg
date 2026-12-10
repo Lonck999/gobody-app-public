@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <g id="组_1432" data-name="组 1432" transform="translate(22910 21036)">
+    <rect id="矩形_840" data-name="矩形 840" width="40" height="40" rx="20" transform="translate(-22910 -21036)" fill="#8359fc"/>
+    <g id="masculine-user" transform="translate(-23012.395 -21030)">
+      <g id="组_1090" data-name="组 1090" transform="translate(119.915)">
+        <path id="路径_1510" data-name="路径 1510" d="M196.54,5.96a2.98,2.98,0,1,0-2.98-2.98A2.98,2.98,0,0,0,196.54,5.96Z" transform="translate(-193.56)" fill="#23d0d6"/>
+      </g>
+      <g id="组_1091" data-name="组 1091" transform="translate(115.395 7.117)">
+        <path id="路径_1511" data-name="路径 1511" d="M130.28,118.15l-3.091-7.262a2.276,2.276,0,0,0-1.719-1.349c-.114-.031-5.037-.031-5.155,0a2.274,2.274,0,0,0-1.716,1.348l-3.09,7.261a1.441,1.441,0,0,0,.11,1.336,1.361,1.361,0,0,0,2.413-.209l1.165-2.736V130.86a1.5,1.5,0,1,0,3,0V121.2h1.387v9.659a1.5,1.5,0,1,0,3,0V116.54l1.165,2.738a1.361,1.361,0,0,0,2.413.209A1.44,1.44,0,0,0,130.28,118.15Z" transform="translate(-115.395 -109.516)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

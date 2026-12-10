@@ -1,0 +1,277 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+</head>
+
+<body>
+    <header class="header">
+        <div class="header_left">
+            <!-- InstanceBeginEditable name="header_left" -->
+            <a href="#" class="prev">
+                <img src="./Images/arrow_left_top.svg" alt="">
+            </a>
+            <!-- InstanceEndEditable -->
+        </div>
+        <a href="#" class="logo">
+            <img src="Images/logo.svg" alt="eHo" />
+        </a>
+        <div class="header_right">
+            <!-- InstanceBeginEditable name="header_right" -->
+
+            <!-- InstanceEndEditable -->
+        </div>
+    </header>
+    <main class="main">
+        <!-- content -->
+        <!-- InstanceBeginEditable name="main" -->
+
+        <div class="new_modal">
+            <div class="nm_box">
+                <a href="javascript:;" class="close">
+                    <img src="Images/GoBody_detect/close.svg">
+                </a>
+                <!-- 空內容，暫以寫死高度420px作為展示用 -->
+                <div class="nm_item" style="height: 420px;"></div>
+                <p class="nm_out_title">穩定階段</p>
+                <!-- 空內容，暫以寫死高度420px作為展示用 -->
+                <div class="nm_item" style="height: 420px;"></div>
+                <p class="nm_out_title">維穩階段</p>
+                <!-- 空內容，暫以寫死高度420px作為展示用 -->
+                <div class="nm_item" style="height: 420px;"></div>
+                <p class="nm_out_title">失衡階段</p>
+            </div>
+        </div>
+
+        <div class="GoBody_detect_balance">
+            <p class="unit_title">平衡性</p>
+            <p class="gdb_title">評估結果</p>
+            <div class="gdb_medal_area">
+                <img src="Images/GoBody_detect/medal.png">
+                <div class="gdbm_text_box">
+                    <p class="gdbmt_title">
+                        恭喜！ <br>
+                        你超過了65.0%的用戶!
+                    </p>
+                    <p class="gdbmt_content">
+                        你的核心穩定性很好，建議在日常訓練中維時腰部、腹部和脊柱的伸展及訓練。你的膝關節不能完全在抬起一定高度時…
+                    </p>
+                </div>
+            </div>
+            <ul class="gdb_evaluate_area">
+                <li class="gdbe_item">
+                    <p class="gdbetitle">
+                        <img src="Images/GoBody_detect/time.svg">
+                        堅持時長
+                    </p>
+                    21s
+                </li>
+                <li class="gdbe_item">
+                    <p class="gdbetitle">
+                        <img src="Images/GoBody_detect/core.svg">
+                        核心穩定性
+                    </p>
+                    <!-- 修改 "data-star" 的數字就可以更改顯示的星星數量了 -->
+                    <div class="gdbe_star" data-star="3"></div>
+                </li>
+                <li class="gdbe_item">
+                    <p class="gdbetitle">
+                        <img src="Images/GoBody_detect/action.svg">
+                        動作標準性
+                    </p>
+                    <!-- 修改 "data-star" 的數字就可以更改顯示的星星數量了 -->
+                    <div class="gdbe_star" data-star="4"></div>
+                </li>
+                <li class="gdbe_item">
+                    <p class="gdbetitle">
+                        <img src="Images/GoBody_detect/leg.svg">
+                        下肢穩定性
+                    </p>
+                    <!-- 修改 "data-star" 的數字就可以更改顯示的星星數量了 -->
+                    <div class="gdbe_star" data-star="4"></div>
+                </li>
+            </ul>
+            <b class="gb_line"></b>
+            <p class="gdb_title">晃動幅度</p>
+            <div class="gdb_net_area">
+                <img src="Images/GoBody_detect/net.svg">
+                <div class="gdbn_info">
+                    <p class="gdbni_stablize">
+                        <b></b>
+                        穩定階段 99%
+                    </p>
+                    <p class="gdbni_maintain">
+                        <b></b>
+                        維穩階段 0%
+                    </p>
+                    <p class="gdbni_loss">
+                        <b></b>
+                        失衡階段 1%
+                    </p>
+                </div>
+            </div>
+            <b class="gb_line"></b>
+            <p class="gdb_title">穩定性記錄</p>
+            <div class="gdb_stablize_area">
+                <div class="gdbs_chart_box">
+                    <div class="gdbsc_l">
+                        <p class="gdbsc_core">
+                            核心肌
+                        </p>
+                        <p class="gdbsc_knee">
+                            膝關節
+                        </p>
+                    </div>
+                    <div class="gdbsc_r">
+                        <div class="gdbsc_main">
+                            <p class="gdbsc_remind">結束原因：身體傾倒</p>
+                            <div class="gdbscm_top">
+                                <!-- 修改 "data-deg" 的數字就可以更改顯示的圖表資訊了 -->
+                                <div class="gdbscm_yAxis" data-deg="90">
+                                    <p>135°</p>
+                                    <p>90°</p>
+                                    <p id="minDeg">45°</p>
+                                </div>
+                                <div class="gdbscm_line">
+                                    <b class="gdbscm_xLine_A"></b>
+                                    <b class="gdbscm_xLine_B"></b>
+                                    <span class="gdbscm_underline">
+                                        <img src="Images/GoBody_detect/people.svg">
+                                        <b></b>
+                                    </span>
+                                </div>
+                            </div>
+                            <!-- 修改 "data-sec" 的數字就可以更改顯示的圖表資訊了 -->
+                            <div class="gdbscm_xAxis" data-sec="20">
+                                <p id="minSec">5s</p>
+                                <p>10s</p>
+                                <p>15s</p>
+                                <p>20s</p>
+                                <p>25s</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="javascript:;" class="gdbs_button">
+                    <p>
+                        <img src="Images/GoBody_detect/img.svg">
+                        查看各階段照片
+                    </p>
+                    <img src="Images/GoBody_detect/link_w.svg">
+                </a>
+            </div>
+        </div>
+        <!-- InstanceEndEditable -->
+        <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+        <nav>
+            <ul>
+                <li class="A"> <a href="#"> <span>首頁</span> </a> </li>
+                <li class="B"> <a href="#"> <span>依和商城</span> </a> </li>
+                <li class="C"> <a href="#" class="booking">
+                        <div class="img_wrap"></div>
+                        <span>預約</span>
+                    </a></li>
+                <li class="D"> <a href="#"><span>附近</span> </a> </li>
+                <li class="E"> <a href="#"><span>會員中心</span> </a> </li>
+            </ul>
+        </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"
+        integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+        $(document).ready(function(){
+            $(".footer nav ul li").eq(4).addClass("focus");
+            starCreate()
+            chartCreate()
+        })
+
+        function starCreate(){
+            const target = $(".gdbe_star")
+            for(let i = 0 ; i < 3 ; i++){
+                let stars = $(target[i]).attr("data-star")
+                for(let j = 1 ; j < 6 ; j++){
+                    let simple = j <= stars ? "star" : "star_g"
+                    $(target[i]).append(`<img src="Images/GoBody_detect/${simple}.svg"></img>`)
+                }
+            }
+        }
+
+        function chartCreate(){
+            const check = /[0-9]/g
+            let xAxis
+
+            xAxisSet()
+            yAxisSet()
+
+            function xAxisSet(){
+                const sec = Number($(".gdbscm_xAxis").attr("data-sec"))
+                const wd = Number($(".gdbscm_line").css("width").split("px")[0] - 10)
+                const minSec = Number($("#minSec").text().match(check).join("") - 5)
+                const xOne = wd / 25
+                let xResult
+                xAxis = sec - minSec
+
+                if(xAxis < 0){
+                    xResult = xOne * 0
+                }else if (xAxis > 25){
+                    xResult = xOne * 25 +12
+                }else{
+                    xResult = xOne * xAxis
+                }
+
+                $(".gdbscm_underline").css("left" ,xResult)
+            }
+
+            function yAxisSet(){
+                const deg = Number($(".gdbscm_yAxis").attr("data-deg"))
+                const minDeg = Number($("#minDeg").text().match(check).join(""))
+                const yOne = 1.288888888888889
+                let yAxis = deg - minDeg
+                let yResult
+
+                if(yAxis < 0){
+                    yResult = yOne * 0
+                }else if (yAxis > 90){
+                    yResult = yOne * 90 + 10
+                }else{
+                    yResult = yOne * yAxis
+                }
+
+                if(yAxis != 0 && xAxis != 0){
+                    $(".gdbscm_underline").addClass("show")
+                    $(".gdbscm_underline > b").css("height",yResult - 22)
+                }
+
+                $(".gdbscm_underline").css("bottom" ,yResult)
+            }
+        }
+
+        $(".close,.gdbs_button").click(function(){
+            $("body").toggleClass("stop_scroll")
+            $(".new_modal").toggleClass("show")
+        })
+    </script>
+    <!-- InstanceEndEditable -->
+
+</body>
+<!-- InstanceEnd -->
+
+</html>

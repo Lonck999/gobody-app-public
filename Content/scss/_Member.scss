@@ -1,0 +1,207 @@
+.member_title {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.Member_login {
+  .account_form_wrap {
+    margin-bottom: 1rem;
+  }
+  .pwd_form_wrap {
+    margin-bottom: 1.875rem;
+  }
+}
+.Member_privacyAndStatement,
+.Member_agreementAndDeclaration {
+  font-size: $f15;
+}
+.Member_index {
+  .user_name {
+    font-size: $f20;
+    font-family: $font_Med;
+    color: $COLOR_GRAY_DARK;
+    margin-bottom: 1.93rem;
+  }
+  .user_avatar {
+    width: 7.5rem;
+    height: 7.5rem;
+    border-radius: 50%;
+    margin: 0 auto;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    margin-bottom: 2rem;
+    box-shadow: 0px 6px 6px rgb(0, 0, 0, 0.2);
+
+    .choose_user_avatar {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      background-color: $COLOR_RED;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+  .user_shortcut {
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid $COLOR_BORDER;
+    a {
+      display: block;
+      text-align: center;
+      font-size: $f14;
+      font-family: $font_Med;
+      color: $COLOR_GRAY;
+    }
+  }
+  .user_function {
+    a {
+      display: block;
+      padding: 0.75rem 2rem 0.75rem 1rem;
+      color: $COLOR_GRAY;
+      border-bottom: 1px solid $COLOR_BORDER;
+      position: relative;
+      &::after {
+        content: "";
+        width: 1rem;
+        height: 1rem;
+        display: block;
+        position: absolute;
+        right: 1rem;
+        top: 50%;
+        transform: translateY(-50%);
+        background: url(../../Images/arrow_right_member.svg) center center
+          no-repeat;
+      }
+    }
+  }
+}
+.Member_QA {
+  .qa {
+    border-bottom: 1px solid $COLOR_BORDER;
+    .qa_title {
+      font-family: $font_Med;
+
+      margin: 0.75rem 0;
+    }
+    .qa_content {
+      padding-bottom: 0.75rem;
+      font-size: $f15;
+      display: none;
+    }
+    &.focus {
+      .qa_title {
+        color: $COLOR_RED;
+      }
+    }
+  }
+}
+.Member_reservation_record {
+  .months {
+    font-size: 0.875rem;
+    font-family: $font_Med;
+    margin-bottom: 1rem;
+
+    > ul {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-y: auto;
+      .month {
+        position: relative;
+        &:not(:last-child) {
+          margin-right: 0.5rem;
+        }
+      }
+      .badge {
+        position: absolute;
+        right: 0;
+        top: 0;
+        background: $COLOR_GRAY;
+        border-radius: 1.25rem;
+        line-height: 1.1rem;
+        font-size: $f12;
+        color: #fff;
+        padding: 0 0.32rem;
+        transform: scale(0.8) translateX(50%);
+      }
+      a {
+        display: block;
+        padding: 0.5rem 0.75rem;
+        white-space: nowrap;
+        border-bottom: 3px solid transparent;
+        color: $COLOR_GRAY;
+      }
+      .month.focus {
+        a {
+          border-color: $COLOR_RED;
+          color: $COLOR_RED;
+        }
+        .badge {
+          background: $COLOR_RED;
+        }
+      }
+    }
+  }
+  .tabs_two{    
+    display: flex;    
+    margin: 0 -0.35rem 1rem -0.35rem;
+
+    a{
+      width: 100%;
+      margin: 0 0.35rem;      
+      border: 1px dashed $COLOR_GRAY_LIGHT2;
+      color: $COLOR_GRAY_LIGHT;
+      font-size: $f13;
+      padding: 0.25rem 0;
+      box-sizing: border-box;
+      border-radius: 0.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      &.focus{
+        font-size: $f15;
+        border: 1px solid $COLOR_RED;
+        background: $COLOR_RED;
+        color: #FFF;
+      }
+    }
+  }
+  .record {
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-end;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    &:not(:last-child) {
+      margin-bottom: 1.5rem;
+    }
+    .record_info {
+      font-size: $f14;
+      font-family: $font_Med;
+      > * {
+        &:not(:last-child) {
+          margin-bottom: 0.375rem;
+        }
+      }
+    }
+    .record_status {
+      margin-left: auto;
+      > * {
+        box-shadow: unset;
+        font-size: $f12;
+        line-height: 2rem;
+        min-width: 5.12rem;
+      }
+      .btn_outline_done {
+        background: $COLOR_BORDER;
+      }
+    }
+  }
+}

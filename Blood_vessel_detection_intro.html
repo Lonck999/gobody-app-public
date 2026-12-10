@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+
+    <style lang="">
+      *,
+      *:before,
+      *:after {
+        box-sizing: border-box;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header_left">
+        <!-- InstanceBeginEditable name="header_left" -->
+        <a href="#" class="prev">
+          <img src="./Images/arrow_left_top.svg" alt="" />
+        </a>
+        <!-- InstanceEndEditable -->
+      </div>
+      <a href="#" class="logo">
+        <img src="Images/logo.svg" alt="eHo" />
+      </a>
+      <div class="header_right">
+        <!-- InstanceBeginEditable name="header_right" -->
+        
+        <!-- InstanceEndEditable -->
+      </div>
+    </header>
+    <main class="main Blood_vessel_detection_intro">
+      <!-- content -->
+      <!-- InstanceBeginEditable name="main" -->
+      <div class="unit_title">血管檢測 名詞介紹</div>
+      <!-- InstanceEndEditable -->
+      <div class="intro_box">
+        <div class="intro_box_title">
+          <span class="f16">ASI</span> ( Arterial Stiffness Index 動脈硬化指數 )
+        </div>
+        <div class="intro_box_content">
+           手臂動脈硬度指數（arterial stiffness
+          index; ASI）可反映動脈血管硬度，因此被建議使用於心血管病風險的評估。
+          ASI 定義:大於最大振幅的80%之振幅所對應 的壓力範圍值。 正常狀況下，ASI
+          值會小於80mmHg， 如果大於100mmHg 即有可能有動脈硬化現象。
+        </div>
+      </div>
+      <div class="intro_box">
+        <div class="intro_box_title">
+          <span class="f16">ABI</span> ( Ankle-Brachial Index 下肢動脈阻塞指數 )
+        </div>
+        <div class="intro_box_content">
+          ABI正常指標值應介於0.9-1.3，因此，若ABI指標值小於0.9，患者就有動脈阻塞的可能。同時，ABI指標值若越低，患者動脈硬化阻塞越嚴重。<br><br>
+          根據ABI的結果，建議採取如下行動：<br>
+          (1)任一血管之ABI小於0.4：已有重度血管病變，需儘快轉介 　給專科醫師治療。<br>
+          (2)任一血管之ABI在0.41-0.9之間：屬於輕至中度的血管病變。建議在三個月之內再測量一次。<br>
+          (3)ABI大於0.9：應無周邊血管病變，每二至三年再追蹤一次即可。
+        </div>
+      </div>
+      <div class="intro_box">
+        <div class="intro_box_title">
+          <span class="f16">PWV</span> ( Pulse Wave Velocity 脈搏傳導速度 )
+        </div>
+        <div class="intro_box_content">
+          PWV的基準值為1,400cm/sec (14m/s)，(>14)
+          數值愈大表示血管壁愈硬，PWV值愈大，罹患冠狀動脈疾病的可能性也愈高。(國際標準值18)
+        </div>
+      </div>
+      <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+      <nav>
+        <ul>
+          <li class="A">
+            <a href="#"> <span>首頁</span> </a>
+          </li>
+          <li class="B">
+            <a href="#"> <span>依和商城</span> </a>
+          </li>
+          <li class="C">
+            <a href="#" class="booking">
+              <div class="img_wrap"></div>
+              <span>預約</span>
+            </a>
+          </li>
+          <li class="D">
+            <a href="#"><span>附近</span> </a>
+          </li>
+          <li class="E">
+            <a href="#"><span>會員中心</span> </a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+
+    <!-- jquery -->
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.js"
+      integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk="
+      crossorigin="anonymous"
+    ></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+      $(function () {
+        $(".footer nav ul li").eq(4).addClass("focus");
+      });
+    </script>
+    <!-- InstanceEndEditable -->
+  </body>
+  <!-- InstanceEnd -->
+</html>

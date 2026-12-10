@@ -1,0 +1,179 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+
+    <style lang="">
+      *,
+      *:before,
+      *:after {
+        box-sizing: border-box;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header_left">
+        <!-- InstanceBeginEditable name="header_left" -->
+        <a href="#" class="prev">
+          <img src="./Images/arrow_left_top.svg" alt="" />
+        </a>
+        <!-- InstanceEndEditable -->
+      </div>
+      <a href="#" class="logo">
+        <img src="Images/logo.svg" alt="eHo" />
+      </a>
+      <div class="header_right">
+        <!-- InstanceBeginEditable name="header_right" -->
+        
+        <!-- InstanceEndEditable -->
+      </div>
+    </header>
+    <main class="main Blood_vessel_detection_history">
+      <!-- content -->
+      <!-- InstanceBeginEditable name="main" -->
+      <div class="unit_title">血管檢測歷史資料</div>
+      <!-- InstanceEndEditable -->
+      <div class="history_search">
+        <div class="mb_0d5rem">
+          查詢期間
+        </div>
+        <div class="d_flex align_items_center">
+          <input type="text" class="history_search_input" value="1990-10-10"><span class="px_0d5rem">~</span> 
+          <input type="text" class="history_search_input" value="1990-10-10">
+          <input type="button" class="history_search_submit" value="查詢">
+        </div>
+        <p class="link"><a href="#">近一周</a><a href="#">近一個月</a><a href="#">近三個月</a></p>
+      </div>      
+      <table class="history_table">
+        <thead>
+          <tr>
+            <th table-data="date-age">日期</th>
+            <th table-data="asi" rowspan="2">ASI</th>
+            <th table-data="asi">右手</th>
+            <th table-data="asi">左手</th>
+            <th table-data="abi">ABI</th>
+            <th table-data="abi">右</th>
+            <th table-data="abi">左</th>
+          </tr>
+          <tr>
+            <th table-data="date-age">血管年齡</th>
+            <th table-data="asi">右腳</th>
+            <th table-data="asi">左腳</th>
+            <th table-data="abi">PWV</th>
+            <th table-data="abi">右</th>
+            <th table-data="abi">左</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td table-data="date-age">2021/05/03</td>
+            <th table-data="asi" rowspan="2">ASI</>
+            <td table-data="asi">50</td>
+            <td table-data="asi">43</td>
+            <th table-data="abi">ABI</th>
+            <td table-data="abi">1.33</td>
+            <td table-data="abi">1.28</td>
+          </tr>
+          <tr>
+            <td table-data="date-age">52</td>
+            <td table-data="asi">163</td>
+            <td table-data="asi">149</td>
+            <th table-data="abi">PWV</th>
+            <td table-data="abi">14.8</td>
+            <td table-data="abi">15.1</td>
+          </tr>
+          <tr>
+            <td table-data="date-age">2021/05/26</td>
+            <th table-data="asi" rowspan="2">ASI</>
+            <td table-data="asi">46</td>
+            <td table-data="asi">41</td>
+            <th table-data="abi">ABI</th>
+            <td table-data="abi">1.28</td>
+            <td table-data="abi">1.23</td>
+          </tr>
+          <tr>
+            <td table-data="date-age">50</td>
+            <td table-data="asi">138</td>
+            <td table-data="asi">140</td>
+            <th table-data="abi">PWV</th>
+            <td table-data="abi">14</td>
+            <td table-data="abi">14.2</td>
+          </tr>
+          <tr>
+            <td table-data="date-age">2021/06/16</td>
+            <th table-data="asi" rowspan="2">ASI</>
+            <td table-data="asi">49</td>
+            <td table-data="asi">39</td>
+            <th table-data="abi">ABI</th>
+            <td table-data="abi">1.37</td>
+            <td table-data="abi">1.28</td>
+          </tr>
+          <tr>
+            <td table-data="date-age">48</td>
+            <td table-data="asi">151</td>
+            <td table-data="asi">162</td>
+            <th table-data="abi">PWV</th>
+            <td table-data="abi">14.5</td>
+            <td table-data="abi">15.4</td>
+          </tr>
+        </tbody>
+      </table>
+      <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+      <nav>
+        <ul>
+          <li class="A">
+            <a href="#"> <span>首頁</span> </a>
+          </li>
+          <li class="B">
+            <a href="#"> <span>依和商城</span> </a>
+          </li>
+          <li class="C">
+            <a href="#" class="booking">
+              <div class="img_wrap"></div>
+              <span>預約</span>
+            </a>
+          </li>
+          <li class="D">
+            <a href="#"><span>附近</span> </a>
+          </li>
+          <li class="E">
+            <a href="#"><span>會員中心</span> </a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+
+    <!-- jquery -->
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.js"
+      integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk="
+      crossorigin="anonymous"
+    ></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+      $(function () {
+        $(".footer nav ul li").eq(4).addClass("focus");
+      });
+    </script>
+    <!-- InstanceEndEditable -->
+  </body>
+  <!-- InstanceEnd -->
+</html>

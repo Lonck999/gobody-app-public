@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+</head>
+
+<body>
+    <header class="header">
+        <div class="header_left">
+            <!-- InstanceBeginEditable name="header_left" -->
+            <a href="#" class="prev">
+                <img src="./Images/arrow_left_top.svg" alt="">
+            </a>
+            <!-- InstanceEndEditable -->
+        </div>
+        <a href="#" class="logo">
+            <img src="Images/logo.svg" alt="eHo" />
+        </a>
+        <div class="header_right">
+            <!-- InstanceBeginEditable name="header_right" -->
+
+            <!-- InstanceEndEditable -->
+        </div>
+    </header>
+    <main class="main">
+        <!-- content -->
+        <!-- InstanceBeginEditable name="main" -->
+        <div class="Coupon_index">
+            <ul class="nav_tabs">
+                <li class="nav_item active" data-control='canuse'>
+                    可兌換
+                </li>
+                <li class="nav_item" data-control="used">
+                    已兌換
+                </li>
+                <li class="nav_item" data-control="expired">
+                    已過期
+                </li>
+            </ul>
+            <div class="tab_content">
+                <div class="tab_pane show" data-labelledby='canuse'>
+                    <div class="empty">
+                        <img src="./Images/coupon_empty.svg" alt="">
+                        <div class="mt_1d5 text_nowrap">即將發送專屬你的優惠券，敬請期待!</div>
+                    </div>
+                </div>
+                <div class="tab_pane " data-labelledby='used'>
+                    <div class="empty">
+                        <img src="./Images/coupon_empty.svg" alt="">
+                        <div class="mt_1d5 text_nowrap">即將發送專屬你的優惠券，敬請期待!</div>
+                    </div>
+                </div>
+                <div class="tab_pane " data-labelledby='expired'>
+                    <div class="empty">
+                        <img src="./Images/coupon_empty.svg" alt="">
+                        <div class="mt_1d5 text_nowrap">即將發送專屬你的優惠券，敬請期待!</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- InstanceEndEditable -->
+        <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+        <nav>
+            <ul>
+                <li class="A"> <a href="#"> <span>首頁</span> </a> </li>
+                <li class="B"> <a href="#"> <span>依和商城</span> </a> </li>
+                <li class="C"> <a href="#" class="booking">
+                        <div class="img_wrap"></div>
+                        <span>預約</span>
+                    </a></li>
+                <li class="D"> <a href="#"><span>附近</span> </a> </li>
+                <li class="E"> <a href="#"><span>會員中心</span> </a> </li>
+            </ul>
+        </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"
+        integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+        $(function () {
+            $(".footer nav ul li").eq(4).addClass("focus");
+        });
+
+        // tabs 
+        $(function () {
+            $('.nav_tabs .nav_item').on('click', function () {
+                toggleTabs(this);
+            });
+        });
+        function toggleTabs(target) {
+            let el = $(target);
+            let el_control = el.data('control');
+            $('.nav_tabs .nav_item').removeClass('active');
+            el.addClass('active');
+            $('.tab_content .tab_pane').removeClass('show');
+            $('.tab_content .tab_pane[data-labelledby=' + el_control + ']').addClass('show');
+        }
+
+
+    </script>
+    <!-- InstanceEndEditable -->
+
+</body>
+<!-- InstanceEnd -->
+
+</html>

@@ -1,0 +1,24 @@
+.Coupon_index {
+  .coupon {
+    .coupon_name {
+      font-size: $f17;
+      font-family: $font_Med;
+      margin-bottom: $f12;
+    }
+    .coupon_info {
+      display: flex;
+      align-items: flex-end;
+      .coupon_copy {
+          margin-left: auto;
+          .btn {
+              box-shadow: unset;
+              min-width: 7rem;
+          }
+      }
+      .coupon_deadline {
+          font-size: $f14;
+          color: $COLOR_GRAY_LIGHT;
+      }
+    }
+  }
+}

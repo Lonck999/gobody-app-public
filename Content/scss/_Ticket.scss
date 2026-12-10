@@ -1,0 +1,196 @@
+.Ticket_index {
+  .ticket {
+    .ticket_info_wrap {
+      display: flex;
+      align-items: center;
+      .ticket_img {
+        flex: 0 0 5.5rem;
+        width: 5.5rem;
+        height: 5rem;
+        border-radius: 0.5rem;
+        background-position: center center;
+        background-size: cover;
+        background-repeat: no-repeat;
+      }
+      .ticket_info {
+        padding-left: $f12;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        .ticket_title {
+          margin-bottom: 0.5rem;
+          color: $COLOR_GRAY_DARK;
+          font-size: $f17;
+        }
+        .ticket_info_item {
+          color: $COLOR_GRAY_LIGHT;
+          font-size: $f14;
+        }
+      }
+    }
+  }
+  .modal {
+    .modal_box {
+      position: relative;
+    }
+    .close {
+      position: absolute;
+      right: 1rem;
+      top: 1rem;
+    }
+    .qrcode {
+      width: 9.5rem;
+      height: auto;
+      margin: 2rem auto $f24;
+      img {
+        max-width: 100%;
+      }
+    }
+    .ticket {
+      display: flex;
+      justify-content: center;
+    }
+  }
+}
+.Ticket_inner {
+  .qrcode {
+    width: 70%;
+    height: auto;
+    margin: 3rem auto;
+    text-align: center;
+  }
+  .records {
+    &_wrap {
+      margin: 0 -1rem;
+    }
+    &_title_wrap {
+      background: $COLOR_PRIMARY;
+      padding: 0.5rem;
+      font-family: "f_Medium", Arial, sans-serif;
+      padding: 0.5rem 1rem;
+      display: flex;
+      align-items: center;
+      a {
+        color: $COLOR_GRAY;
+      }
+    }
+    &_title {
+    }
+    &_more {
+      margin-left: auto;
+      font-size: $f14;
+      font-family: initial;
+      display: inline-flex;
+      align-items: center;
+      img {
+        padding-left: 0.5rem;
+      }
+    }
+    .record {
+      display: flex;
+      font-size: $f14;
+      &:first-child {
+        border-top: 0;
+      }
+      &:last-child {
+        border-bottom: 1px solid $COLOR_BORDER;
+      }
+      > * {
+        flex: 1;
+        padding: 0 0.75rem;
+      }
+      .used_num {
+        flex: 0 0 50px;
+      }
+    }
+  }
+  .payment_modal {
+    .title {
+      margin-bottom: 1.5rem;
+      font-family: "NotoSerifCJKtc_bold";
+      line-height: 1;
+      text-align: center;
+    }
+  }
+  .payment_info {
+    font-size: $f14;
+    .item {
+      display: flex;
+      &:first-child {
+        border-top: 0;
+      }
+    }
+    .name, .value {
+      padding: 0 0.5rem;
+    }
+    .name {
+    }
+    .value {
+      flex: 1;
+      text-align: right;
+    }
+  }
+  .payment_method {
+    margin-bottom: 0;
+    &:first-child {
+      border-top: 0;
+    }
+    &:last-child {
+      border-bottom: 1px solid $COLOR_BORDER;
+    }
+    .method_info {
+      display: flex;
+      align-items: center;
+      flex: 1;
+      .img {
+        flex: 0 0 50px;
+        max-width: 50px;
+        margin-left: auto;
+      }
+    }
+  }
+  .payment_success_icon {
+    flex: 0 0 50px;
+    max-width: 50px;
+    margin-right: 1rem;
+  }
+  .payment_success_info_wrap {
+    .train:first-child {
+      border-top: 0;
+    }
+  }
+  .payment_success_info {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    .name,
+    .value {
+      padding: 0 0.5rem;
+    }
+    .value {
+      flex: 1;
+      text-align: right;
+
+      &.master_card {
+        position: relative;
+        padding-right: 3rem;
+        &:after {
+          content: "";
+          position: absolute;
+          background: url("../../Images/master_card.png") center center
+            no-repeat;
+          background-size: contain;
+          display: block;
+          width: 25px;
+          height: 25px;
+          right: .5rem;
+          top: 50%;
+          transform: translateY(-50%);
+        }
+      }
+    }
+    &:not(:last-child) {
+      margin-bottom: .5rem;
+    }
+  }
+}

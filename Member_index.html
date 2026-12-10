@@ -1,0 +1,143 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+</head>
+
+<body>
+    <header class="header">
+        <div class="header_left">
+            <!-- InstanceBeginEditable name="header_left" --> <a class="referral_code" href="#"> <img
+                    src="Images/command_code.svg" alt="推薦碼" /> 推薦碼 </a> <!-- InstanceEndEditable -->
+        </div>
+        <a href="#" class="logo"> <img src="Images/logo.svg" alt="eHo" /> </a>
+        <div class="header_right">
+            <!-- InstanceBeginEditable name="header_right" --><a href="#" class="shopping_cart"> <img
+                    src="Images/shopping_cart.svg" alt="購物車"> </a> <a href="#" class="notice"> <img
+                    src="Images/bell.svg" alt="通知" /> </a><!-- InstanceEndEditable -->
+        </div>
+    </header>
+    <main class="main">
+        <!-- content -->
+        <!-- InstanceBeginEditable name="main" -->
+        <div class="Member_index">
+            <div class="user_name">
+                王小明
+            </div>
+            <div class="user_avatar"
+            style="background-image: url(https://api.example.com/photo-1522075469751-3a6694fb2f61?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80);"
+            >
+                <a href="#" class="choose_user_avatar">
+                    <img src="./Images/camera.svg" alt=""><br>
+                </a>
+            </div>
+            <ul class="user_shortcut">
+                <li>
+                    <a href="">
+                        <img src="./Images/reservation.svg" alt=""><br>
+                        預約記錄
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                        <img src="./Images/insurance.svg" alt=""><br>
+                        測量記錄
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                        <img src="./Images/online_order.svg" alt=""><br>
+                        我的訂單
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                        <img src="./Images/whish_list.svg" alt=""><br>
+                        我的收藏
+                    </a>
+                </li>
+            </ul>
+            <ul class="user_function">
+                <li>
+                    <a href="#">
+                        會員資料
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        優惠券
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        紅利點數紀錄
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        手表裝置設定
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        協議及聲明
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        常見問題
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        登出
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <!-- InstanceEndEditable -->
+        <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+        <nav>
+            <ul>
+                <li class="A"> <a href="#"> <span>首頁</span> </a> </li>
+                <li class="B"> <a href="#"> <span>依和商城</span> </a> </li>
+                <li class="C"> <a href="#" class="booking">
+                        <div class="img_wrap"></div>
+                        <span>預約</span>
+                    </a></li>
+                <li class="D"> <a href="#"><span>附近</span> </a> </li>
+                <li class="E"> <a href="#"><span>會員中心</span> </a> </li>
+            </ul>
+        </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"
+        integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+        $(function () {
+            $(".footer nav ul li").eq(4).addClass("focus");
+        });
+    </script>
+    <!-- InstanceEndEditable -->
+
+</body>
+<!-- InstanceEnd -->
+
+</html>

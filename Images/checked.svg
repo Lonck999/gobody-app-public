@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="checked" width="80" height="80" viewBox="0 0 80 80">
+    <defs>
+        <style>
+            .cls-3{fill:#fff}
+        </style>
+    </defs>
+    <circle id="椭圆_21" cx="40" cy="40" r="40" fill="#0a6da0" transform="translate(0 0)"/>
+    <path id="路径_50" fill="#095881" d="M188.8 185.892l20.461 20.461a39.765 39.765 0 0 0 29.5-38.411v-1.13L222.692 152z" transform="translate(-159.176 -128.15)"/>
+    <g id="组_106" transform="translate(13.368 19.645)">
+        <path id="路径_51" d="M112.627 216.985a4.7 4.7 0 0 1 0 6.527l-3.64 3.64a4.7 4.7 0 0 1-6.527 0l-15.942-16.066a4.7 4.7 0 0 1 0-6.527l3.64-3.64a4.7 4.7 0 0 1 6.527 0z" class="cls-3" transform="translate(-85.2 -187.926)"/>
+        <path id="路径_52" d="M193.334 126.518a4.7 4.7 0 0 1 6.527 0l3.64 3.64a4.7 4.7 0 0 1 0 6.527l-27.616 27.49a4.7 4.7 0 0 1-6.527 0l-3.64-3.64a4.7 4.7 0 0 1 0-6.527z" class="cls-3" transform="translate(-151.973 -125.2)"/>
+    </g>
+</svg>

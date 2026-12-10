@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+</head>
+
+<body>
+    <header class="header">
+        <div class="header_left">
+            <!-- InstanceBeginEditable name="header_left" -->
+            <a href="#" class="prev">
+                <img src="./Images/arrow_left_top.svg" alt="">
+            </a>
+            <!-- InstanceEndEditable -->
+        </div>
+        <a href="#" class="logo">
+            <img src="Images/logo.svg" alt="eHo" />
+        </a>
+        <div class="header_right">
+            <!-- InstanceBeginEditable name="header_right" -->
+
+            <!-- InstanceEndEditable -->
+        </div>
+    </header>
+    <main class="main">
+        <!-- content -->
+        <!-- InstanceBeginEditable name="main" -->
+        <div class="Order_payment">
+            <div class="text_center info">
+                <div class="mb_0d5">
+                    支付時間剩餘 <span>02:59</span>
+                </div>
+                <div class="font_num size_20 text_red mb_0d5">
+                    ＄8,360
+                </div>
+                <div class="size_14 text_gray_dark">
+                    訂單編號：202105260099
+                </div>
+            </div>
+            <div class="methods">
+
+                <label for="credit" class="form_wrap checkbox_wrap method ">
+                    <input type="radio" class="form_control" id="credit" name="payment_method" checked />
+                    <span class="form_checkbox"></span>
+                    <div class="method_info">
+                        <div class="name">信用卡</div>
+                        <div class="img">
+                            <img src="./Images/card_payment.svg" alt="">
+                        </div>
+                    </div>
+                </label>
+                <label for="linepay" class="form_wrap checkbox_wrap method ">
+                    <input type="radio" class="form_control" id="linepay" name="payment_method" />
+                    <span class="form_checkbox"></span>
+                    <div class="method_info">
+                        <div class="name">LINE Pay</div>
+                        <div class="img">
+                            <img src="./Images/line_payment.jpg" alt="">
+                        </div>
+                    </div>
+                </label>
+                <label for="applepay" class="form_wrap checkbox_wrap method ">
+                    <input type="radio" class="form_control" id="applepay" name="payment_method" />
+                    <span class="form_checkbox"></span>
+                    <div class="method_info">
+                        <div class="name">Apple Pay</div>
+                        <div class="img">
+                            <img src="./Images/apple_pament.jpg" alt="">
+                        </div>
+                    </div>
+                </label>
+            </div>
+            <button class="btn btn_primary">
+                立即付款
+            </button>
+        </div>
+        <!-- InstanceEndEditable -->
+        <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+        <nav>
+            <ul>
+                <li class="A"> <a href="#"> <span>首頁</span> </a> </li>
+                <li class="B"> <a href="#"> <span>依和商城</span> </a> </li>
+                <li class="C"> <a href="#" class="booking">
+                        <div class="img_wrap"></div>
+                        <span>預約</span>
+                    </a></li>
+                <li class="D"> <a href="#"><span>附近</span> </a> </li>
+                <li class="E"> <a href="#"><span>會員中心</span> </a> </li>
+            </ul>
+        </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"
+        integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+        $(function () {
+            $(".footer nav ul li").eq(4).addClass("focus");
+        });
+    </script>
+    <!-- InstanceEndEditable -->
+
+</body>
+<!-- InstanceEnd -->
+
+</html>

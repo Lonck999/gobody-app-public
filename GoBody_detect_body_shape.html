@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+</head>
+
+<body>
+    <header class="header">
+        <div class="header_left">
+            <!-- InstanceBeginEditable name="header_left" -->
+            <a href="#" class="prev">
+                <img src="./Images/arrow_left_top.svg" alt="">
+            </a>
+            <!-- InstanceEndEditable -->
+        </div>
+        <a href="#" class="logo">
+            <img src="Images/logo.svg" alt="eHo" />
+        </a>
+        <div class="header_right">
+            <!-- InstanceBeginEditable name="header_right" -->
+
+            <!-- InstanceEndEditable -->
+        </div>
+    </header>
+    <main class="main">
+        <!-- content -->
+        <!-- InstanceBeginEditable name="main" -->
+        <div class="GoBody_detect_body_shape">
+            <p class="unit_title">身型/比例</p>
+            <ul class="gd_nav">
+                <li class="focus" data-number="1">
+                    <span>
+                        身型<br>
+                        Body shape
+                    </span>
+                </li>
+                <li data-number="2">
+                    <span>
+                        比例<br>
+                        Body proportion
+                    </span>
+                </li>
+            </ul>
+
+            <div class="gdbs_pages">
+                <div class="gdbs_page1">
+                    <img src="Images/GoBody_detect/body_shape_ex_01.png">
+                    <div class="gdbs_scroll">
+                        <img src="Images/GoBody_detect/body_shape_01.png">
+                        <img src="Images/GoBody_detect/body_shape_02.png">
+                        <img src="Images/GoBody_detect/body_shape_03.png">
+                        <img src="Images/GoBody_detect/body_shape_04.png">
+                        <img src="Images/GoBody_detect/body_shape_05.png">
+                        <img class="focus" src="Images/GoBody_detect/body_shape_06.png">
+                    </div>
+                </div>
+                <div class="gdbs_page2 d_none">
+                    <p class="gdbs_title">亞洲女性平均為6.95頭身</p>
+                    <img src="Images/GoBody_detect/body_shape_ex_02.png">
+                    <p class="gdbs_remind">計算方法：身高/頭全高</p>
+
+                    <p class="gdbs_title">亞洲女性理想腰臀比0.67~0.80</p>
+                    <img src="Images/GoBody_detect/body_shape_ex_03.png">
+                    <p class="gdbs_remind">計算方法：腰圍/臀圍</p>
+
+                    <p class="gdbs_title">亞洲女性平均為0.449</p>
+                    <img src="Images/GoBody_detect/body_shape_ex_04.png">
+                    <p class="gdbs_remind">計算方法：腿長/身高</p>
+                </div>
+            </div>
+        </div>
+        <!-- InstanceEndEditable -->
+        <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+        <nav>
+            <ul>
+                <li class="A"> <a href="#"> <span>首頁</span> </a> </li>
+                <li class="B"> <a href="#"> <span>依和商城</span> </a> </li>
+                <li class="C"> <a href="#" class="booking">
+                        <div class="img_wrap"></div>
+                        <span>預約</span>
+                    </a></li>
+                <li class="D"> <a href="#"><span>附近</span> </a> </li>
+                <li class="E"> <a href="#"><span>會員中心</span> </a> </li>
+            </ul>
+        </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"
+        integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+        $(document).ready(function(){
+            $(".footer nav ul li").eq(4).addClass("focus");
+            gdbsScrollEvent()
+        })
+
+        $(".gd_nav >li").click(function(){
+            $(".gd_nav >li").removeClass("focus")
+            $(this).addClass("focus")
+            let target = $(this).attr("data-number")
+            $(".gdbs_pages >div").addClass("d_none")
+            $(`.gdbs_pages >div:nth-of-type(${target})`).removeClass("d_none")
+        })
+
+        function gdbsScrollEvent(){
+            let w_w = $(window).width();
+            let gdbs_focus_w = $(".gdbs_scroll >img")[0].offsetWidth;
+            let gdbs_focus = $(".gdbs_scroll >img.focus").position().left;
+            $(".gdbs_scroll").scrollLeft(gdbs_focus + gdbs_focus_w / 2 - w_w / 2);
+        }
+    </script>
+    <!-- InstanceEndEditable -->
+
+</body>
+<!-- InstanceEnd -->
+
+</html>

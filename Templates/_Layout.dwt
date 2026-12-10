@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>健人App</title>
+<!-- TemplateEndEditable -->
+<!-- slick -->
+<link rel="stylesheet" href="../Plugins/slick/slick.css" />
+<link rel="stylesheet" href="../Plugins/slick/slick-theme.css" />
+<!-- all.css -->
+<link rel="stylesheet" href="../Content/css/all.css" />
+<!-- TemplateBeginEditable name="head" -->
+<!-- TemplateEndEditable -->
+</head>
+<body>
+<header class="header">
+  <div class="header_left"> <!-- TemplateBeginEditable name="header_left" --> <a class="referral_code" href="#"> <img src="../Images/command_code.svg" alt="推薦碼" /> 推薦碼 </a> <!-- TemplateEndEditable --> </div>
+  <a href="#" class="logo"> <img src="../Images/logo.svg" alt="eHo" /> </a>
+  <div class="header_right">
+  <!-- TemplateBeginEditable name="header_right" --><a href="#" class="shopping_cart"> <img src="../Images/shopping_cart.svg" alt=購物車"> </a> <a href="#" class="notice"> <img src="../Images/bell.svg" alt="通知" /> </a>  
+  <!-- TemplateEndEditable --></div></header>
+<main class="main"> 
+  <!-- content --> 
+  <!-- TemplateBeginEditable name="main" --><!-- TemplateEndEditable --> 
+  <!-- end content --> 
+</main>
+	  <!-- 0716修改選單 -->
+<footer class="footer">
+  <nav>
+    <ul>
+      <li class="A"> <a href="#"> <span>首頁</span> </a> </li>
+      <li class="B"> <a href="#"> <span>依和商城</span> </a> </li>
+      <li class="C"> <a href="#" class="booking">
+        <div class="img_wrap"></div>
+        <span>預約</span> </a></li>
+      <li class="D"> <a href="#"><span>附近</span> </a> </li>
+      <li class="E"> <a href="#"><span>會員中心</span> </a> </li>
+    </ul>
+  </nav>
+</footer>
+	  <!-- 0716修改選單 -->
+<!-- jquery --> 
+<script
+      src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+<!-- TemplateBeginEditable name="Scripts" --><!-- TemplateEndEditable --> 
+</body>
+</html>

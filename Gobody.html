@@ -1,0 +1,403 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+
+    <style lang="">
+      *,
+      *:before,
+      *:after {
+        box-sizing: border-box;
+      }
+    </style>
+  </head>
+
+  <body >
+    <header class="header">
+      <div class="header_left">
+        <!-- InstanceBeginEditable name="header_left" -->
+        <a href="#" class="prev">
+          <img src="./Images/arrow_left_top.svg" alt="" />
+        </a>
+        <!-- InstanceEndEditable -->
+      </div>
+      <a href="#" class="logo">
+        <img src="Images/logo.svg" alt="eHo" />
+      </a>
+      <div class="header_right">
+        <!-- InstanceBeginEditable name="header_right" -->
+
+        <!-- InstanceEndEditable -->
+      </div>
+    </header>
+    <main class="main">
+      <!-- content -->
+      <!-- InstanceBeginEditable name="main" -->
+      <div class="Gobody"  id="app">
+        <div class="unit_title">Gobody檢測</div>
+        <ul class="color_cards">
+          <li class="color_card color_card_red">
+            <div class="color_card_badge">
+              <img src="./Images/common/man-around.svg" alt="" />
+            </div>
+            <div class="color_card_header">
+              <div class="color_card_title">總檢測</div>
+              <div class="color_card_time">22 4月,2021 下午 05:14</div>
+            </div>
+            <div class="color_card_body">
+              <ul class="color_card_info">
+                <li class="color_card_info_item">
+                  <div class="color_card_info_item_title">健壯指數</div>
+                  <div class="color_card_info_item_content">22.0</div>
+                  <div class="color_card_info_item_remark">(19.5~21.5)</div>
+                </li>
+                <li class="color_card_info_item">
+                  <div class="color_card_info_item_title">內臟脂肪</div>
+                  <div class="color_card_info_item_content">14</div>
+                  <div class="color_card_info_item_remark">(1-9)</div>
+                </li>
+                <li class="color_card_info_item">
+                  <div class="color_card_info_item_title">總能量消秏</div>
+                  <div class="color_card_info_item_content">2840kcal</div>
+                </li>
+                <li class="color_card_info_item">
+                  <div class="color_card_info_item_title">身體年齡</div>
+                  <div class="color_card_info_item_content">45</div>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li class="color_card color_card_blue color_card_has_table">
+            <div class="color_card_badge">
+              <img src="./Images/common/acupuncture.svg" alt="" />
+            </div>
+            <div class="color_card_header">
+              <div class="color_card_title">體成份構成</div>
+            </div>
+            <div class="color_card_body">
+              <table class="color_card_table">
+                <thead>
+                  <tr>
+                    <th>項目</th>
+                    <th>測量值</th>
+                    <th>標準範圍</th>
+                    <th>評估</th>
+                    <th>與上次對比</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>體重</td>
+                    <td>94.4kg</td>
+                    <td>58.6-71.6</td>
+                    <td class="text_red">偏高</td>
+                  </tr>
+                  <tr>
+                    <td>脂肪量</td>
+                    <td>29.3kg</td>
+                    <td>6.5-13.0</td>
+                    <td class="text_red">偏高</td>
+                  </tr>
+                  <tr>
+                    <td>去脂體重</td>
+                    <td>65.1kg</td>
+                    <td>52.1-58.6</td>
+                    <td class="text_red">偏高</td>
+                  </tr>
+                  <tr>
+                    <td>無機鹽</td>
+                    <td>4.3kg</td>
+                    <td>3.6-4.1</td>
+                    <td>充足</td>
+                  </tr>
+                  <tr>
+                    <td>肌肉量</td>
+                    <td>60.8kg</td>
+                    <td>48.4-54.5</td>
+                    <td>充足</td>
+                  </tr>
+                  <tr>
+                    <td>蛋白質</td>
+                    <td>13.5kg</td>
+                    <td>10.4-11.7</td>
+                    <td>充足</td>
+                  </tr>
+                  <tr>
+                    <td>身體水分</td>
+                    <td>47.3kg</td>
+                    <td>38.0-42.8</td>
+                    <td class="text_red">偏高</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </li>
+          <li class="color_card color_card_green">
+            <div class="color_card_badge">
+              <img src="./Images/common/pilates.svg" alt="" />
+            </div>
+            <div class="color_card_header">
+              <div class="color_card_title">姿態檢查</div>
+            </div>
+            <div class="color_card_body">
+              <div class="color_card_chart">
+                <div class="color_card_chart_item" v-for="item in postureCheck">
+                  <div class="color_card_chart_item_title">{{item.name}}</div>
+                  <div class="color_card_chart_item_content">
+                    <div
+                      class="color_card_chart_item_content_state"
+                      :style="item.arrowStyle"
+                    >
+                      <img src="./Images/common/arrow-down-red.svg" alt="" />
+                      <span>{{item.state}}</span>
+                    </div>
+                    <div
+                      class="color_card_chart_item_content_bar"
+                      :style="item.bgStyle"
+                    >
+                      <template v-for="(num, index) in item.range">
+                        <span :style="{left: item.percents[index]}"
+                          >{{num}}</span
+                        >
+                      </template>
+                    </div>
+                    <div class="color_card_chart_item_content_remark">
+                      單位:{{item.unit}}
+                    </div>
+                  </div>
+                  <a
+                    href="#"
+                    class="color_card_chart_item_link"
+                    @click.prevent="showImgModal(item)"
+                  >
+                    <img src="./Images/common/gragh.svg" alt="" />
+                    全身圖
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <div class="img_modal" v-if='modalShow'>
+          <div class="img_modal_content">
+            <div class="img_modal_header">
+              <h4 class="img_modal_title">
+                {{modalTitle}}
+              </h4>
+              <a class="img_modal_close" href="#" @click.prevent='hideImgModal'>
+                <img src="./Images/common/close.svg" alt="">
+              </a>
+            </div>
+            <div class="img_modal_body">
+              <img :src="modalImgUrl" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- InstanceEndEditable -->
+      <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+      <nav>
+        <ul>
+          <li class="A">
+            <a href="#"> <span>首頁</span> </a>
+          </li>
+          <li class="B">
+            <a href="#"> <span>依和商城</span> </a>
+          </li>
+          <li class="C">
+            <a href="#" class="booking">
+              <div class="img_wrap"></div>
+              <span>預約</span>
+            </a>
+          </li>
+          <li class="D">
+            <a href="#"><span>附近</span> </a>
+          </li>
+          <li class="E">
+            <a href="#"><span>會員中心</span> </a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+   
+    <!-- vue -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.14"></script>
+    <script>
+      var app = new Vue({
+        el: "#app",
+        data: {
+          postureCheck: [
+            {
+              name: "膝超伸",
+              value: 177,
+              start: 180,
+              end: 160,
+              range: [175, 170, 165],
+              percents: [],
+              bgStyle: { backgroundImage: "" },
+              img: "./Images/common/feet.png",
+              arrowStyle: { left: "" },
+              unit: "角度",
+              state: "正常",
+            },
+            {
+              name: "O/X型腿",
+              value: 172,
+              start: 180,
+              end: 160,
+              range: [175, 170, 165],
+              percents: [],
+              bgStyle: { backgroundImage: "" },
+              img: "./Images/common/feet.png",
+              arrowStyle: { left: "" },
+              unit: "角度",
+              state: "輕微",
+            },
+            {
+              name: "骨盆前傾",
+              value: 83,
+              start: 90,
+              end: 70,
+              range: [85, 80, 75],
+              percents: [],
+              bgStyle: { backgroundImage: "" },
+              img: "./Images/common/feet.png",
+              arrowStyle: { left: "" },
+              unit: "角度",
+              state: "輕微",
+            },
+            {
+              name: "骨盆側傾",
+              value: 13,
+              start: 0,
+              end: 20,
+              range: [5, 10, 15],
+              percents: [],
+              bgStyle: { backgroundImage: "" },
+              img: "./Images/common/feet.png",
+              arrowStyle: { left: "" },
+              unit: "角度",
+              state: "中度",
+            },
+            {
+              name: "高低肩",
+              value: 4,
+              start: 0,
+              end: 45,
+              range: [5, 15, 30],
+              percents: [],
+              bgStyle: { backgroundImage: "" },
+              img: "./Images/common/feet.png",
+              arrowStyle: { left: "" },
+              unit: "mm",
+              state: "正常",
+            },
+            {
+              name: "圓肩駝背",
+              value: 35,
+              start: 0,
+              end: 45,
+              range: [5, 15, 30],
+              percents: [],
+              bgStyle: { backgroundImage: "" },
+              img: "./Images/common/feet.png",
+              arrowStyle: { left: "" },
+              unit: "mm",
+              state: "重度",
+            },
+            {
+              name: "頸椎前沿",
+              value: 18,
+              start: 0,
+              end: 45,
+              range: [5, 15, 30],
+              percents: [],
+              bgStyle: { backgroundImage: "" },
+              img: "./Images/common/feet.png",
+              arrowStyle: { left: "" },
+              unit: "角度",
+              state: "中度",
+            },
+            {
+              name: "頸椎側彎",
+              value: 3,
+              start: 0,
+              end: 20,
+              range: [5, 10, 15],
+              percents: [],
+              bgStyle: { backgroundImage: "" },
+              img: "./Images/common/feet.png",
+              arrowStyle: { left: "" },
+              unit: "角度",
+              state: "正常",
+            },
+          ],
+          modalTitle: '',
+          modalImgUrl: '',
+          modalShow: false,
+        },
+        methods: {
+          initChartBar() {
+            this.postureCheck.forEach(function (item) {
+              item.percents = item.range.map(function (num) {
+                var endDiff = item.end - item.start;
+                var rangeDiff = num - item.start;
+                var percent = (rangeDiff / endDiff) * 100 + "%";
+                return percent;
+              });
+              item.bgStyle.backgroundImage = `linear-gradient(to right, #FFC566 0%, #FFC566 ${item.percents[0]}, #fda867 ${item.percents[0]}, #fda867 ${item.percents[1]}, #fa8d69 ${item.percents[1]}, #fa8d69 ${item.percents[2]}, #f2786d ${item.percents[2]}, #f2786d 100%)`;
+
+              var endDiff = item.end - item.start;
+              var rangeDiff = item.value - item.start;
+              var percent = (rangeDiff / endDiff) * 100 + "%";
+              item.arrowStyle.left = percent;
+            });
+          },
+          showImgModal(item) {
+            this.modalShow = true;
+            document.body.classList.add('overflow_y_hidden');
+            this.modalTitle = item.name;
+            this.modalImgUrl = item.img;
+          },
+          hideImgModal() {
+            this.modalShow = false;
+            document.body.classList.remove('overflow_y_hidden');
+          }
+        },
+        mounted() {
+          this.initChartBar();
+        },
+      });
+    </script>
+    <!-- jquery -->
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.js"
+      integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk="
+      crossorigin="anonymous"
+    ></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+      $(function () {
+        $(".footer nav ul li").eq(4).addClass("focus");
+      });
+    </script>
+    <!-- InstanceEndEditable -->
+  </body>
+  <!-- InstanceEnd -->
+</html>

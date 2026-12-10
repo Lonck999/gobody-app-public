@@ -1,0 +1,77 @@
+/*@font-face {
+    font-family: 'NotoSansCJKtc';
+    src: url(../../Font/NotoSans-hinted/NotoSans-Regular.ttf);
+}
+*/
+
+@font-face {
+    font-family: 'NotoSerifCJKtc';
+    src: url(../../Font/NotoSerifCJKtc-hinted/NotoSerifCJKtc-Regular.otf);
+}
+
+@font-face {
+    font-family: 'NotoSerifCJKtc';
+    font-weight: 300;
+    src: url(../../Font/NotoSerifCJKtc-hinted/NotoSerifCJKtc-Light.otf);
+}
+
+@font-face {
+    font-family: 'NotoSerifCJKtc_bold';
+    font-weight: bold;
+    src: url(../../Font/NotoSerifCJKtc-hinted/NotoSerifCJKtc-Bold.otf);
+}
+
+@font-face {
+    font-family: 'NotoSerifCJKtc';
+    font-weight: 400;
+    src: url(../../Font/NotoSerifCJKtc-hinted/NotoSerifCJKtc-Medium.otf);
+}
+
+@font-face {
+    font-family: 'NotoSerifCJKtc';
+    font-weight: bold;
+    src: url(../../Font/NotoSerifCJKtc-hinted/NotoSerifCJKtc-Bold.otf);
+}
+
+//font-size
+$f12: 0.75rem;
+$f13: 0.8125rem;
+$f14: 0.875rem;
+$f15: 0.9375rem;
+$f16: 1rem;
+$f17: 1.0625rem;
+$f18: 1.125rem;
+$f19: 1.1875rem;
+$f20: 1.25rem;
+$f21: 1.3125rem;
+$f23: 1.4375rem;
+$f24: 1.5rem;
+$f25: 1.5625rem;
+$f27: 1.6875rem;
+$f29: 1.8125rem;
+
+@font-face {
+    font-family: "f_Medium";
+    font-style: normal;
+    src: url("../../Font/NotoSansTC-Medium.otf") format("OpenType");
+}
+
+@font-face {
+    font-family: "f_Regular";
+    font-style: normal;
+    src: url("../../Font/NotoSansTC-Regular.otf") format("OpenType");
+}
+
+@font-face {
+    font-family: "DIN2014-Demi";
+    src: url("../../Font/1dd1c7d8df011c2266f33ebd5927c0ab.eot"); /* IE9*/
+    src: url("../../Font/1dd1c7d8df011c2266f33ebd5927c0ab.eot?#iefix") format("embedded-opentype"), /* IE6-IE8 */
+    url("../../Font/1dd1c7d8df011c2266f33ebd5927c0ab.woff2") format("woff2"), /* chrome firefox */
+    url("../../Font/1dd1c7d8df011c2266f33ebd5927c0ab.woff") format("woff"), /* chrome firefox */
+    url("../../Font/1dd1c7d8df011c2266f33ebd5927c0ab.ttf") format("truetype"), /* chrome firefox opera Safari, Android, iOS 4.2+*/
+    url("../../Font/1dd1c7d8df011c2266f33ebd5927c0ab.svg#DIN2014-Demi") format("svg"); /* iOS 4.1- */
+}
+
+$font_n: "DIN2014-Demi";
+$font_All: "f_Regular",Arial,sans-serif;
+$font_Med: "f_Medium",Arial,sans-serif;

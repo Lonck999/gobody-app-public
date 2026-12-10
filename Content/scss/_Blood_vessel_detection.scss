@@ -1,0 +1,163 @@
+.Blood_vessel_detection {
+  .detection_bar {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+
+    .detection_bar_arrow {
+      position: absolute;
+      bottom: 25px;
+      left: 0;
+      transform: translateX(-50%);
+    }
+    
+  }
+  .detection_body {
+    text-align: center;
+    position: relative;
+  }
+  .detection_body_item {
+    padding: 1rem 0.75rem 0.375rem 0.75rem;
+    box-shadow: 2px 2px 0 rgb(0 0 0 / 10%);
+    width: 113px;
+    border-radius: 0.5rem;
+    position: absolute;
+    &_left {
+      background: #fff7f7;
+      left: 0;
+      .detection_body_item_header {
+        background: #dc6d36;
+      }
+    }
+    &_right {
+      background: #E8FAFB;
+      right: 0;
+      .detection_body_item_header {
+        background: #199094;
+      }
+    }
+    &_header {
+      font-size: 0.75rem;
+      color: #fff;
+      border-radius: 0.25rem;
+      position: absolute;
+      left: 5px;
+      top: 0;
+      transform: translateY(-50%);
+      padding: 2px 0.5rem;
+    }
+    &_left1, &_right1 {
+      top: 1rem;
+    }
+    &_left2, &_right2 {
+      top: 8rem;
+    }
+    &_left3, &_right3 {
+      top: 20rem;
+    }
+    &_left4, &_right4 {
+      top: 29rem;
+    }
+
+    &_name {
+      font-size: 0.75rem;
+    }
+  }
+}
+.Blood_vessel_detection_intro {
+  .intro_box {
+    border: 2px solid #FE6867;
+    padding: 1rem;
+    background: #FFEFEF;
+    border-radius: 0.5rem;
+    &_title {
+      color: #FE6867;
+      font-size: 0.75rem;
+      margin-bottom: 0.25rem;
+    }
+    &_content {
+      font-size: 0.75rem;
+    }
+    &:not(:last-child) {
+      margin-bottom: 1rem;
+    }
+  }
+}
+.Blood_vessel_detection_history {
+  .history_search {
+    margin-bottom: 1rem;
+    &_input {
+      width: 108px;
+      background: #FCFCFC;
+      border: 1px solid #EEEEEE;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0.25rem;
+      font-size: 1rem;
+    }
+    &_submit {
+      padding: 0.5rem 1.5rem;
+      margin-left: 1rem;
+      border-radius: 2rem;
+      font-size: 1rem;
+      border: 2px solid #C62933;
+      color: #C62933;
+      background: #fff;
+    }
+
+    .link{
+      padding: 0.5rem 0 0 0.75rem;
+      a{
+        color: #C62933;
+        margin: 0 1rem 0 0;
+      }
+    }
+   
+  }
+  .history_table {
+    width: 100%;
+    font-size: 0.75rem;
+    th,td {
+      padding: 0.3rem 0.5rem;
+      text-align: center;
+      vertical-align: middle;
+    &[table-data="date-age"] {
+      background: #F5F5F5;
+      color: #4B525B;
+    }
+    &[table-data="asi"] {
+      background: #EBFAFE;
+      color: #4B525B;
+    }
+    &[table-data="abi"] {
+      background: #FFEFEF;
+      color: #4B525B;
+    }
+   
+    }
+    tbody {
+      th[table-data="asi"] {
+        color: #3DC9EE;
+      }
+      th[table-data="abi"] {
+        color: #FE6867;
+      }
+      tr:nth-child(2n+2) {
+      border-bottom: 1px solid #fff;
+
+      }
+    }
+    thead {
+      border-bottom: 1px solid #fff;
+      th[table-data="asi"] {
+        background: #3DC9EE;
+        color: #fff;
+
+      }
+      th[table-data="abi"] {
+        background: #FE6867;
+        color: #fff;
+      }
+    }
+    
+  }
+}

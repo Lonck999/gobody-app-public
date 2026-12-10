@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+</head>
+
+<body>
+    <header class="header">
+        <div class="header_left">
+            <!-- InstanceBeginEditable name="header_left" -->
+            <a href="#" class="prev">
+                <img src="./Images/arrow_left_top.svg" alt="">
+            </a>
+            <!-- InstanceEndEditable -->
+        </div>
+        <a href="#" class="logo">
+            <img src="Images/logo.svg" alt="eHo" />
+        </a>
+        <div class="header_right">
+            <!-- InstanceBeginEditable name="header_right" -->
+
+            <!-- InstanceEndEditable -->
+        </div>
+    </header>
+    <main class="main">
+        <!-- content -->
+        <!-- InstanceBeginEditable name="main" -->
+        <div class="Ticket_index Ticket_inner">
+            <div class="d_flex align_items_center justify_content_center mb_2">
+                <img class="payment_success_icon" src="./Images/checked_g.svg" alt="">
+                <div>
+                    <div class="font_med text_gray_dark mb_0d5">付款完成</div>
+                    <div class="size_14">
+                        付款完成，您可至付款記錄查詢明細
+                    </div>
+                </div>
+            </div>
+            <div class="capsule payment_success_info_wrap">
+                <div class="train">
+                    <div class="payment_success_info">
+                        <div class="name">
+                            付款日期
+                        </div>
+                        <div class="value">
+                            2021/07/08 09:09:09
+                        </div>
+                    </div>
+                </div>
+                <div class="train">
+                    <div class="payment_success_info">
+                        <div class="name">
+                            交易序號
+                        </div>
+                        <div class="value">
+                            i457632399921314
+                        </div>
+                    </div>
+                    <div class="payment_success_info">
+                        <div class="name">
+                            付款方法
+                        </div>
+                        <div class="value master_card">
+                            **** **** **** 9999
+                        </div>
+                    </div>
+                    <div class="payment_success_info">
+                        <div class="name">
+                            付款金額
+                        </div>
+                        <div class="value font_num size_16 text_red">
+                            NT$ 500 
+                        </div>
+                    </div>
+                </div>
+                <div class="train">
+                    <div class="payment_success_info">
+                        <div class="name">
+                            收款方名稱
+                        </div>
+                        <div class="value">
+                            新店民權店
+                        </div>
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+        <!-- InstanceEndEditable -->
+        <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+        <nav>
+            <ul>
+                <li class="A"> <a href="#"> <span>首頁</span> </a> </li>
+                <li class="B"> <a href="#"> <span>依和商城</span> </a> </li>
+                <li class="C"> <a href="#" class="booking">
+                        <div class="img_wrap"></div>
+                        <span>預約</span>
+                    </a></li>
+                <li class="D"> <a href="#"><span>附近</span> </a> </li>
+                <li class="E"> <a href="#"><span>會員中心</span> </a> </li>
+            </ul>
+        </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"
+        integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+        $(function () {
+            $(".footer nav ul li").eq(4).addClass("focus");
+        });
+    </script>
+    <!-- InstanceEndEditable -->
+
+</body>
+<!-- InstanceEnd -->
+
+</html>

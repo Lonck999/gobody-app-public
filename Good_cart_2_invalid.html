@@ -1,0 +1,254 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+    <!-- slick -->
+    <link rel="stylesheet" href="Plugins/slick/slick.css" />
+    <link rel="stylesheet" href="Plugins/slick/slick-theme.css" />
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+</head>
+
+<body>
+    <header class="header">
+        <div class="header_left">
+            <!-- InstanceBeginEditable name="header_left" -->
+            <a href="#" class="prev">
+                <img src="./Images/arrow_left_top.svg" alt="">
+            </a>
+            <!-- InstanceEndEditable -->
+        </div>
+        <a href="#" class="logo"> <img src="Images/logo.svg" alt="eHo" /> </a>
+        <div class="header_right">
+            <!-- InstanceBeginEditable name="header_right" --><a href="#" class="shopping_cart"> <img
+                    src="Images/shopping_cart.svg" alt="購物車"> </a> <a href="#" class="notice"> <img
+                    src="Images/bell.svg" alt="通知" /> </a>
+            <!-- InstanceEndEditable -->
+        </div>
+    </header>
+    <main class="main">
+        <!-- content -->
+        <!-- InstanceBeginEditable name="main" -->
+
+        <div class="Good">
+            <div class="Good_cart_2">
+                <ol class="good_steps">
+                    <li class="active has_arrow"><span class="num">1</span>確認商品明細</li>
+                    <li class="active has_arrow"><span class="num">2</span>填寫付款資料</li>
+                    <li><span class="num">3</span>訂購完成</li>
+                </ol>
+                <div class="cart_items">
+                    <div class="cart_item">
+                        <div class="good_wrap">
+                            <a href="#" class="good_img"
+                                style="background-image: url('https://api.example.com/photo-1523275335684-37898b6baf30?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MXx8cHJvZHVjdHxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60;') ">
+                            </a>
+                            <div class="good_info">
+                                <a href="#" class="good_title">
+                                    EECP療程(10堂)
+                                </a>
+                                <p class="num_type">
+                                    <input type="button" value="－" class="l" disabled=""><input type="text"
+                                        value="1"><input type="button" value="+" class="r">
+                                </p>
+                            </div>
+                        </div>
+                        <div class="total">
+                            小計<span class="good_price">$1,000</span>
+                        </div>
+                    </div>
+                    <div class="cart_item">
+                        <div class="good_wrap">
+                            <a href="#" class="good_img"
+                                style="background-image: url('https://api.example.com/photo-1523275335684-37898b6baf30?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MXx8cHJvZHVjdHxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60;') ">
+                            </a>
+                            <div class="good_info">
+                                <a href="#" class="good_title">
+                                    海礦礦物質濃縮液
+                                </a>
+                                <p class="num_type">
+                                    <input type="button" value="－" class="l" disabled=""><input type="text"
+                                        value="1"><input type="button" value="+" class="r">
+                                </p>
+                            </div>
+                        </div>
+                        <div class="total">
+                            小計<span class="good_price">$1,000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="form_sec">
+                    <div class="sec_title">
+                        收件資訊
+                    </div>
+                    <div class="form_wrap mb_1 ">
+                        <label for="" class="form_label"> 配送方式 (必填) </label>
+                        <select name="" id="" class="form_control" required>
+                            <option value="">請選擇</option>
+                            <option value="" selected>宅配</option>
+                        </select>
+                    </div>
+                    <label for="same_member" class="form_wrap checkbox_wrap_tick mb_1 ">
+                        <input type="checkbox" class="form_control" id="same_member">
+                        <span class="form_checkbox"></span>
+                        <span>收件人同會員資料</span>
+                    </label>
+                    <div class="form_wrap mb_1 ">
+                        <label for="name" class="form_label"> 收件人姓名 ( 必填) </label>
+                        <input type="text" class="form_control" id="name" placeholder="請輸入收件人姓名" value="王大明" required />
+                    </div>
+                    <div class="form_wrap mb_1 ">
+                        <label for="tel" class="form_label"> 電話 ( 必填) </label>
+                        <input type="tel" class="form_control" id="tel" placeholder="請輸入電話" value="0900-000-000"
+                            required />
+                    </div>
+                    <div class="form_wrap mb_1 ">
+                        <label for="address" class="form_label"> 地址 ( 必填) </label>
+                        <div class="form_group">
+                            <select name="" id="" class="form_control" required>
+                                <option value="">請選擇</option>
+                                <option value="" selected>縣市</option>
+                            </select>
+                            <select name="" id="" class="form_control" required>
+                                <option value="">請選擇</option>
+                                <option value="" selected>行政區</option>
+                            </select>
+                        </div>
+                        <input type="tel" class="form_control" id="address" placeholder="地址" required />
+                    </div>
+                    <div class="form_wrap mb_1 ">
+                        <label for="mail" class="form_label"> E-mail </label>
+                        <input type="email" class="form_control" id="mail" placeholder="請輸入收件人E-mail" required />
+                    </div>
+                    <div class="sec_title">
+                        付款資訊
+                    </div>
+                    <div class="form_wrap mb_1 error">
+                        <label for="coupon" class="form_label"> 優惠券 </label>
+                        <input type="text" class="form_control" id="coupon" placeholder="請輸入折扣碼" required />
+                        <div class="invalid">
+                            折扣碼無效，請重新輸入
+                        </div>
+                    </div>
+                    <label for="discount" class="form_wrap checkbox_wrap_tick mb_1 ">
+                        <input type="checkbox" class="form_control" id="discount">
+                        <span class="form_checkbox"></span>
+                        <span>紅利點折抵 本單可折抵 <span>$0</span></span>
+                    </label>
+                    <div class="form_wrap mb_1 ">
+                        <label for="" class="form_label"> 付款方式 ( 必填) </label>
+                        <select name="" id="" class="form_control" required>
+                            <option value="" selected>請選擇</option>
+                        </select>
+                    </div>
+                    <div class="form_wrap mb_1 ">
+                        <label for="" class="form_label"> 配送開立發票方式 </label>
+                        <select name="" id="" class="form_control" >
+                            <option value="" >請選擇</option>
+                            <option value="" selected>二聯式發票</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="Good_cart">
+                    <div class="btn_group">
+                        <div class="good_total">
+                            合計<span class="price">$2,000</span><span class="small">(含運費 $150)</span>
+                            <small class="total_price">
+                                總價 : <span class="text_red">$2000</span>
+                            </small>
+                        </div>
+                        <button class="btn btn_primary">確認購買</button>
+                    </div>
+                </div>
+                <div class="checkout_details">
+                    <div class="checkout_title">
+                        結帳明細
+                    </div>
+                    <div class="checkout_items">
+                        <div class="checkout_item">
+                            <div class="title">
+                                商品合計
+                            </div>
+                            <div class="value">
+                                ＄2,000
+                            </div>
+                        </div>
+                        <div class="checkout_item">
+                            <div class="title">
+                                運費 <span>(未滿 NT$3,000，運費 NT$150)</span>
+                            </div>
+                            <div class="value">
+                                ＄150
+                            </div>
+                        </div>
+                        <div class="checkout_item">
+                            <div class="title">
+                                優惠券折扣
+                            </div>
+                            <div class="value">
+                                -＄0
+                            </div>
+                        </div>
+                        <div class="checkout_item mb_1 ">
+                            <div class="title">
+                                紅利點折扣
+                            </div>
+                            <div class="value">
+                                -＄0
+                            </div>
+                        </div>
+                        <div class="checkout_item total ">
+                            <div class="title">
+                                結帳金額
+                            </div>
+                            <div class="value">
+                                ＄2,150
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- InstanceEndEditable -->
+        <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+        <nav>
+            <ul>
+                <li class="A"> <a href="#"> <span>首頁</span> </a> </li>
+                <li class="B"> <a href="#"> <span>依和商城</span> </a> </li>
+                <li class="C"> <a href="#" class="booking">
+                        <div class="img_wrap"></div>
+                        <span>預約</span>
+                    </a></li>
+                <li class="D"> <a href="#"><span>附近</span> </a> </li>
+                <li class="E"> <a href="#"><span>會員中心</span> </a> </li>
+            </ul>
+        </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"
+        integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+        $(function () {
+            $(".footer").hide();
+        });
+    </script>
+    <!-- InstanceEndEditable -->
+</body>
+<!-- InstanceEnd -->
+
+</html>

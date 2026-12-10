@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="en"><!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+<!-- slick -->
+<link rel="stylesheet" href="Plugins/slick/slick.css" />
+<link rel="stylesheet" href="Plugins/slick/slick-theme.css" />
+<!-- all.css -->
+<link rel="stylesheet" href="Content/css/all.css" />
+<!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+</head>
+<body>
+<header class="header">
+  <div class="header_left"> <!-- InstanceBeginEditable name="header_left" --> <a class="referral_code" href="#"> <img src="Images/command_code.svg" alt="推薦碼" /> 推薦碼 </a> <!-- InstanceEndEditable --> </div>
+  <a href="#" class="logo"> <img src="Images/logo.svg" alt="eHo" /> </a>
+  <div class="header_right">
+  <!-- InstanceBeginEditable name="header_right" --><a href="#" class="notice"> <img src="Images/document.svg" alt="紀錄" /> </a>
+            <!-- InstanceEndEditable --></div></header>
+<main class="main"> 
+  <!-- content --> 
+  <!-- InstanceBeginEditable name="main" -->
+        <div class="unit_title">goBody檢測</div>
+        <div class="data_form">
+            <div class="A_style">
+                <p>測量時間：2021-06-24 09:00</p>
+            </div>
+            <div class="B_style">
+                <p>
+                    <b>體重</b>
+                    <span>
+                        <o>75.0</o>kg
+                    </span>
+                </p>
+                <p>
+                    <b>BMI</b>
+                    <span>
+                        <o>25.0</o>
+                    </span>
+                </p>
+                <p>
+                    <b>體脂率</b>
+                    <span>
+                        <o>11.2</o>%
+                    </span>
+                </p>
+                <p>
+                    <b>骨骼肌</b>
+                    <span>
+                        <o>2.61</o>kg
+                    </span>
+                </p>
+                <p>
+                    <b>身體水份</b>
+                    <span>
+                        <o>11.2</o>kg
+                    </span>
+                </p>
+                <p>
+                    <b>基礎代謝</b>
+                    <span>
+                        <o>1485</o>kcal
+                    </span>
+                </p>
+                <p>
+                    <b>體型評估</b>
+                    <span>健壯</span>
+                </p>
+            </div>
+        </div>
+        <!-- InstanceEndEditable --> 
+  <!-- end content --> 
+</main>
+	  <!-- 0716修改選單 -->
+<footer class="footer">
+  <nav>
+    <ul>
+      <li class="A"> <a href="#"> <span>首頁</span> </a> </li>
+      <li class="B"> <a href="#"> <span>依和商城</span> </a> </li>
+      <li class="C"> <a href="#" class="booking">
+        <div class="img_wrap"></div>
+        <span>預約</span> </a></li>
+      <li class="D"> <a href="#"><span>附近</span> </a> </li>
+      <li class="E"> <a href="#"><span>會員中心</span> </a> </li>
+    </ul>
+  </nav>
+</footer>
+	  <!-- 0716修改選單 -->
+<!-- jquery --> 
+<script
+      src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+<scripts type="text/javascript"> <!-- InstanceBeginEditable name="Scripts" -->
+        <script src="Plugins/slick/slick.min.js"></script>
+        <script>
+            $(document).ready(function () {
+                $(".big_item").slick({
+                    arrows: false,
+                    dots: true
+                });
+            });
+            $(function () {
+                $(".footer nav ul li").eq(4).addClass("focus");
+            });
+        </script><!-- InstanceEndEditable --> </scripts>
+</body>
+<!-- InstanceEnd --></html>

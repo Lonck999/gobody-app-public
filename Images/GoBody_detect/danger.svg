@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="29" height="24" viewBox="0 0 29 24">
+  <defs>
+    <filter id="多边形_20" x="0" y="0" width="29" height="24" filterUnits="userSpaceOnUse">
+      <feOffset input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feFlood flood-color="red"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="组_1302" data-name="组 1302" transform="translate(-180.5 -217.5)">
+    <g transform="matrix(1, 0, 0, 1, 180.5, 217.5)" filter="url(#多边形_20)">
+      <path id="多边形_20-2" data-name="多边形 20" d="M9.168,1.248a1,1,0,0,1,1.664,0l8.131,12.2A1,1,0,0,1,18.131,15H1.869a1,1,0,0,1-.832-1.555Z" transform="translate(4.5 4.5)" fill="red"/>
+    </g>
+    <path id="联合_91" data-name="联合 91" d="M0,8.313a1,1,0,1,1,1,1A1,1,0,0,1,0,8.313Zm0-6.25C0,.924.447,0,1,0S2,.924,2,2.064A21.55,21.55,0,0,1,1,6.188,21.534,21.534,0,0,1,0,2.064Z" transform="translate(194.001 226)" fill="#fff"/>
+  </g>
+</svg>

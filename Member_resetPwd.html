@@ -1,0 +1,137 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- InstanceBeginEditable name="doctitle" -->
+  <title>健人App</title>
+  <!-- InstanceEndEditable -->
+  <!-- slick -->
+  <link rel="stylesheet" href="Plugins/slick/slick.css" />
+  <link rel="stylesheet" href="Plugins/slick/slick-theme.css" />
+  <!-- all.css -->
+  <link rel="stylesheet" href="Content/css/all.css" />
+  <!-- InstanceBeginEditable name="head" -->
+  <!-- InstanceEndEditable -->
+</head>
+
+<body>
+  <header class="header">
+    <div class="header_left">
+      <!-- InstanceBeginEditable name="header_left" -->
+
+      <!-- InstanceEndEditable -->
+    </div>
+    <a href="#" class="logo"> <img src="Images/logo.svg" alt="eHo" /> </a>
+    <div class="header_right">
+      <!-- InstanceBeginEditable name="header_right" -->
+      <a href="#" class="shopping_cart">
+        <img src="Images/shopping_cart.svg" alt="購物車" />
+      </a>
+      <a href="#" class="notice">
+        <img src="Images/bell.svg" alt="通知" />
+      </a>
+      <!-- InstanceEndEditable -->
+    </div>
+  </header>
+  <main class="main">
+    <!-- content -->
+    <!-- InstanceBeginEditable name="main" -->
+    <div class="Member_resetPwd">
+      <h1 class="member_title">請重新設定您的重新密碼</h1>
+      <div class="form_wrap mb_1">
+        <label for="tel" class="form_label"> 手機號碼 </label>
+        <input type="text" class="form_control" id="tel" placeholder="請輸入您的手機號碼" />
+      </div>
+      <div class="form_wrap mb_1">
+        <label for="verification_code" class="form_label"> 驗證碼 </label>
+        <div class="group_wrap">
+          <input type="text" class="form_control" id="verification_code" placeholder="請輸入驗證碼" />
+          <button class="btn btn_outline_primary">獲取驗證碼</button>
+        </div>
+      </div>
+      <div class="form_wrap mb_1">
+        <label for="pwd" class="form_label"> 新密碼 </label>
+        <div class="pwd_wrap">
+          <input type="password" class="form_control" id="pwd" placeholder="請輸入6~12位英數密碼" />
+          <a href="#" class="pwd_eye">
+            <img src="./Images/eye.svg" alt="顯示密碼">
+          </a>
+        </div>
+      </div>
+      <div class="form_wrap mb_1d5">
+        <label for="repwd" class="form_label"> 再次輸入新密碼 </label>
+        <div class="pwd_wrap">
+          <input type="password" class="form_control" id="repwd" placeholder="請再次輸入新密碼" />
+          <a href="#" class="pwd_eye">
+            <img src="./Images/eye.svg" alt="顯示密碼">
+          </a>
+        </div>
+      </div>
+      <label for="agree_rule" class="form_wrap checkbox_wrap ">
+        <input type="checkbox" class="form_control" id="agree_rule" />
+        <span class="form_checkbox"></span>
+        <span>我同意以此資料註冊會員，並同意 <a href="#" class="text_red">會員使用條款</a></span>
+      </label>
+      <button class="btn btn_primary mb_1">
+        送出
+      </button>
+    </div>
+    <!-- InstanceEndEditable -->
+    <!-- end content -->
+  </main>
+  <!-- 0716修改選單 -->
+  <footer class="footer">
+    <nav>
+      <ul>
+        <li class="A">
+          <a href="#"> <span>首頁</span> </a>
+        </li>
+        <li class="B">
+          <a href="#"> <span>依和商城</span> </a>
+        </li>
+        <li class="C">
+          <a href="#" class="booking">
+            <div class="img_wrap"></div>
+            <span>預約</span>
+          </a>
+        </li>
+        <li class="D">
+          <a href="#"><span>附近</span> </a>
+        </li>
+        <li class="E">
+          <a href="#"><span>會員中心</span> </a>
+        </li>
+      </ul>
+    </nav>
+  </footer>
+  <!-- 0716修改選單 -->
+  <!-- jquery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk="
+    crossorigin="anonymous"></script>
+
+  <!-- InstanceBeginEditable name="Scripts" -->
+  <script>
+    // toggle pwd
+    $(function () {
+      $('.pwd_eye').on('click', function (e) {
+        togglePwd(this, e);
+      });
+    });
+    function togglePwd(el, e) {
+      e.preventDefault();
+      $(el).siblings('.form_control').attr('type', 'text');
+    }
+    $(function () {
+      $(".footer nav ul li").eq(4).addClass("focus");
+    });
+  </script>
+  <!-- InstanceEndEditable -->
+
+</body>
+<!-- InstanceEnd -->
+
+</html>

@@ -1,0 +1,141 @@
+//clearfix
+.clearfix {
+  &::after {
+    display: block;
+    content: "";
+    clear: both;
+  }
+}
+
+//Colors
+.text_normal {
+  color: $COLOR_GRAY;
+}
+.text_gray_light {
+  color: $COLOR_GRAY_LIGHT;
+}
+.text_gray_dark {
+  color: $COLOR_GRAY_DARK;
+}
+.text_red {
+  color: $COLOR_RED;
+}
+.text_blue {
+  color: $COLOR_BLUE;
+}
+.text_green {
+  color: $COLOR_GREEN;
+}
+
+//size
+.size_16 {
+  font-size: 1rem;
+}
+.size_14 {
+  font-size: $f14;
+}
+.size_12 {
+  font-size: $f12;
+}
+.size_20 {
+  font-size: $f20;
+}
+.size_32 {
+  font-size: 2rem;
+}
+
+//text
+.text_center {
+  text-align: center;
+}
+.text_left {
+  text-align: left;
+}
+.text_right {
+  text-align: right;
+}
+.line_through {
+  text-decoration: line-through;
+}
+.text_nowrap {
+  white-space: nowrap;
+}
+
+//spacing
+.mt_1 {
+  margin-top: 1rem !important;
+}
+.mb_1 {
+  margin-bottom: 1rem !important;
+}
+.mb_2 {
+  margin-bottom: 2rem !important;
+}
+.mb_1d5 {
+  margin-bottom: 1.5rem !important;
+}
+.mt_1d5 {
+  margin-top: 1.5rem !important;
+}
+.mb_0d75 {
+  margin-bottom: 0.75rem !important;
+}
+.mb_0d5 {
+  margin-bottom: 0.5rem !important;
+}
+.pt_1 {
+  padding-top: 1rem !important;
+}
+.pb_1 {
+  padding-bottom: 1rem !important;
+}
+.py_1 {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+}
+
+//flex
+.d_flex {
+  display: flex !important;
+}
+.justify_content_center {
+  justify-content: center !important;
+}
+.align_items_center {
+  align-items: center !important;
+}
+
+//border
+.border {
+  border: 1px solid $COLOR_BORDER;
+}
+.border_bottom {
+  border-bottom: 1px solid $COLOR_BORDER;
+}
+.border_top {
+  border-top: 1px solid $COLOR_BORDER;
+}
+.border_left {
+  border-left: 1px solid $COLOR_BORDER;
+}
+.border_right {
+  border-right: 1px solid $COLOR_BORDER;
+}
+
+//font-family
+.font_num {
+  font-family: $font_n;
+}
+
+.font_med {
+  font-family: $font_Med;
+}
+
+
+// rwd -------
+@mixin rwd_374 {
+	@media screen and (max-width: 374px) {
+		@content;
+	}
+}
+

@@ -1,0 +1,334 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+
+    <style lang="">
+      *,
+      *:before,
+      *:after {
+        box-sizing: border-box;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header_left">
+        <!-- InstanceBeginEditable name="header_left" -->
+        <a href="#" class="prev">
+          <img src="./Images/arrow_left_top.svg" alt="" />
+        </a>
+        <!-- InstanceEndEditable -->
+      </div>
+      <a href="#" class="logo">
+        <img src="Images/logo.svg" alt="eHo" />
+      </a>
+      <div class="header_right">
+        <!-- InstanceBeginEditable name="header_right" -->
+        <a href="#" class="history">
+          <img src="./Images/common/history.svg" alt="" />
+        </a>
+        <!-- InstanceEndEditable -->
+      </div>
+    </header>
+    <main class="main Blood_vessel_detection">
+      <!-- content -->
+      <!-- InstanceBeginEditable name="main" -->
+      <div class="unit_title">血管檢測</div>
+      <ul class="color_cards mb_2rem">
+        <li class="color_card color_card_red">
+          <div class="color_card_badge">
+            <img src="./Images/common/detection.svg" alt="" />
+          </div>
+          <a href="#" class="color_card_intro_btn">
+            <img src="./Images/common/info.svg" alt="" />
+          </a>
+          <div class="color_card_header">
+            <div class="color_card_title">總檢測</div>
+            <div class="color_card_time">28 10月,2021 下午 10:00</div>
+          </div>
+          <div class="color_card_body">
+            <ul class="color_card_info mb_1rem">
+              <li class="color_card_info_item">
+                <div class="color_card_info_item_title">血管年齡</div>
+                <div class="color_card_info_item_content">
+                  <span class="color_danger f24">37</span>
+                </div>
+              </li>
+              <li class="color_card_info_item">
+                <div class="color_card_info_item_title">心跳</div>
+                <div class="color_card_info_item_content">
+                  <span class="color_danger f24">66</span>
+                  <span class="f12">BPM</span>
+                </div>
+              </li>
+            </ul>
+            <div class="color_card_item mb_1rem">
+              <div class="mb_1rem">動脈硬化指數(ASI)</div>
+              <div class="detection_bar">
+                <img class="detection_bar_img" src="./Images/common/ASI-percent2.svg" alt="" />
+                <img
+                  class="detection_bar_arrow detection_bar_arrow_blue"
+                  src="./Images/common/arrow_blue.svg"
+                  alt=""
+                  style="left: calc(50 / 210 * 100%)"
+                />
+                <img
+                  class="detection_bar_arrow detection_bar_arrow_red"
+                  src="./Images/common/arrow_red.svg"
+                  alt=""
+                  style="left: calc(40 / 210 * 100%)"
+                />
+              </div>
+            </div>
+            <div class="color_card_item">
+              <div class="mb_1rem">下肢動脈阻塞指數(ABI)</div>
+              <div class="detection_bar">
+                <img  class="detection_bar_img" src="./Images/common/ABI-percent.svg" alt="" />
+                <img
+                  class="detection_bar_arrow detection_bar_arrow_blue"
+                  src="./Images/common/arrow_blue.svg"
+                  alt=""
+                  style="left: calc((2 - 1.3) / 2 * 100%)"
+                />
+                <img
+                  class="detection_bar_arrow detection_bar_arrow_red"
+                  src="./Images/common/arrow_red.svg"
+                  alt=""
+                  style="left: calc((2 - 1.2) / 2 * 100%)"
+                />
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <div class="detection_body">
+        <img class="detection_body_img" src="./Images/common/body.svg" alt="" />
+        <div
+          class="
+            detection_body_item
+            detection_body_item_left
+            detection_body_item_left1
+          "
+        >
+          <div class="detection_body_item_header">右側 R</div>
+          <div class="detection_body_item_body">
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">ABI</div>
+              <div class="detection_body_item_content">1.35</div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="
+            detection_body_item
+            detection_body_item_left
+            detection_body_item_left2
+          "
+        >
+          <div class="detection_body_item_header">右側手臂動脈</div>
+          <div class="detection_body_item_body">
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">ASI</div>
+              <div class="detection_body_item_content">29</div>
+            </div>
+
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">SYS</div>
+              <div class="detection_body_item_content">108</div>
+            </div>
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">DIA</div>
+              <div class="detection_body_item_content">75</div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="
+            detection_body_item
+            detection_body_item_left
+            detection_body_item_left3
+          "
+        >
+          <div class="detection_body_item_header">右側腳裸動脈</div>
+          <div class="detection_body_item_body">
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">ASI</div>
+              <div class="detection_body_item_content">86</div>
+            </div>
+
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">SYS</div>
+              <div class="detection_body_item_content">146</div>
+            </div>
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">DIA</div>
+              <div class="detection_body_item_content">82</div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="
+            detection_body_item
+            detection_body_item_left
+            detection_body_item_left4
+          "
+        >
+          <div class="detection_body_item_header">右側脈搏傳導</div>
+          <div class="detection_body_item_body">
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">PWV</div>
+              <div class="detection_body_item_content">12.8</div>
+            </div>
+            <div class="d_flex justify_content_between" style="line-height: 1">
+              <div class="detection_body_item_name"></div>
+              <div class="detection_body_item_content">
+                <span class="color_gray f12"> m/sec </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="
+            detection_body_item
+            detection_body_item_right
+            detection_body_item_right1
+          "
+        >
+          <div class="detection_body_item_header">左側 L</div>
+          <div class="detection_body_item_body">
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">ABI</div>
+              <div class="detection_body_item_content">1.22</div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="
+            detection_body_item
+            detection_body_item_right
+            detection_body_item_right2
+          "
+        >
+          <div class="detection_body_item_header">左側手臂動脈</div>
+          <div class="detection_body_item_body">
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">ASI</div>
+              <div class="detection_body_item_content">40</div>
+            </div>
+
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">SYS</div>
+              <div class="detection_body_item_content">106</div>
+            </div>
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">DIA</div>
+              <div class="detection_body_item_content">74</div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="
+            detection_body_item
+            detection_body_item_right
+            detection_body_item_right3
+          "
+        >
+          <div class="detection_body_item_header">左側腳裸動脈</div>
+          <div class="detection_body_item_body">
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">ASI</div>
+              <div class="detection_body_item_content">125</div>
+            </div>
+
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">SYS</div>
+              <div class="detection_body_item_content">132</div>
+            </div>
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">DIA</div>
+              <div class="detection_body_item_content">64</div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="
+            detection_body_item
+            detection_body_item_right
+            detection_body_item_right4
+          "
+        >
+          <div class="detection_body_item_header">左側脈搏傳導</div>
+          <div class="detection_body_item_body">
+            <div class="d_flex align_items_center justify_content_between">
+              <div class="detection_body_item_name">PWV</div>
+              <div class="detection_body_item_content">12.9</div>
+            </div>
+            <div class="d_flex justify_content_between" style="line-height: 1">
+              <div class="detection_body_item_name"></div>
+              <div class="detection_body_item_content">
+                <span class="color_gray f12"> m/sec </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- InstanceEndEditable -->
+      <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+      <nav>
+        <ul>
+          <li class="A">
+            <a href="#"> <span>首頁</span> </a>
+          </li>
+          <li class="B">
+            <a href="#"> <span>依和商城</span> </a>
+          </li>
+          <li class="C">
+            <a href="#" class="booking">
+              <div class="img_wrap"></div>
+              <span>預約</span>
+            </a>
+          </li>
+          <li class="D">
+            <a href="#"><span>附近</span> </a>
+          </li>
+          <li class="E">
+            <a href="#"><span>會員中心</span> </a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+
+    <!-- jquery -->
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.js"
+      integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk="
+      crossorigin="anonymous"
+    ></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+      $(function () {
+        $(".footer nav ul li").eq(4).addClass("focus");
+      });
+    </script>
+    <!-- InstanceEndEditable -->
+  </body>
+  <!-- InstanceEnd -->
+</html>

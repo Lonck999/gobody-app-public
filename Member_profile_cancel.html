@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<!-- InstanceBegin template="/Templates/_Layout.dwt" codeOutsideHTMLIsLocked="false" -->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>健人App</title>
+    <!-- InstanceEndEditable -->
+
+    <!-- all.css -->
+    <link rel="stylesheet" href="Content/css/all.css" />
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+</head>
+
+<body>
+    <header class="header">
+        <div class="header_left">
+            <!-- InstanceBeginEditable name="header_left" -->
+            <a href="#" class="prev">
+                <img src="./Images/arrow_left_top.svg" alt="">
+            </a>
+            <!-- InstanceEndEditable -->
+        </div>
+        <a href="#" class="logo"> <img src="Images/logo.svg" alt="eHo" /> </a>
+        <div class="header_right">
+            <!-- InstanceBeginEditable name="header_right" -->
+          
+            <!-- 已儲存樣式 -->
+                <a class="save saved" href="#">
+                    儲存
+                </a>
+            <!-- 已儲存樣式 -->
+            
+            <!-- InstanceEndEditable -->
+        </div>
+    </header>
+    <main class="main">
+        <!-- content -->
+        <!-- InstanceBeginEditable name="main" -->
+        <div class="Member_profile">
+            <div class="form_wrap mb_1 ">
+                <label for="" class="form_label"> 姓名 </label>
+                <input type="text" class="form_control" id="" value="王大明" placeholder="" />
+            </div>
+            <div class="form_wrap mb_1 ">
+                <label for="" class="form_label"> 身分證字號 </label>
+                <input type="text" class="form_control" id="" value="A123456789" placeholder="" />
+            </div>
+            <div class="form_wrap mb_1 ">
+                <div class="form_label"> 性別 </div>
+                <div class="radio_wrap">
+                    <label for="male">
+                        <input type="radio" name="gender" class="form_control" id="male" placeholder="" checked />
+                        <div class="radio_view">
+                            男
+                        </div>
+                    </label>
+                    <label for="female">
+                        <input type="radio" name="gender" class="form_control" id="female" placeholder="" />
+                        <div class="radio_view">
+                            女
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form_wrap mb_1 ">
+                <label for="" class="form_label"> 生日 </label>
+                <input type="text" class="form_control" id="" value="1990-10-10" placeholder="" />
+            </div>
+            <div class="form_wrap mb_1 ">
+                <label for="" class="form_label"> 身高（公分） </label>
+                <input type="text" class="form_control" id="" value="1990-10-10" placeholder="" />
+            </div>
+            <div class="form_wrap mb_1 ">
+                <label for="" class="form_label"> 體重（公斤） </label>
+                <input type="text" class="form_control" id="" value="70" placeholder="" />
+            </div>
+            <div class="form_wrap mb_1 ">
+                <label for="" class="form_label"> 手機號碼 </label>
+                <input type="tel" class="form_control" id="" value="0900-000-000" placeholder="" />
+            </div>
+            <div class="form_wrap mb_1 ">
+                <label for="" class="form_label"> Email </label>
+                <input type="email" class="form_control" id="" value="user@example.com" placeholder="" />
+            </div>
+            <div class="form_wrap mb_1 ">
+                <label for="" class="form_label"> 地址 </label>
+                <input type="text" class="form_control" id="" value="台北市內湖區新湖三路266號3樓" placeholder="" />
+            </div>
+            <div class="form_wrap mb_1 ">
+                <label for="" class="form_label"> 密碼 </label>
+                <input type="password" class="form_control" id="" value="123456" placeholder="" />
+            </div>
+            <div class="form_wrap mb_1 ">
+                <label for="" class="form_label"> 確認密碼 </label>
+                <input type="password" class="form_control" id="" value="" placeholder="請再次輸入密碼" />
+            </div>
+            <div class="modal show">
+                <div class="modal_mask">
+                    <div class="modal_box">
+                        <div class="text_center">
+                            <div class="mb_1d5">
+                                如果退出，您的資料不會被儲存
+                            </div>
+                        </div>
+                        <div class="modal_btn_group">
+                            <button class="btn btn_outline_secondary">取消</button>
+                            <button class="btn btn_primary">確認</button>
+                        </div>
+                      
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- InstanceEndEditable -->
+        <!-- end content -->
+    </main>
+    <!-- 0716修改選單 -->
+    <footer class="footer">
+        <nav>
+            <ul>
+                <li class="A"> <a href="#"> <span>首頁</span> </a> </li>
+                <li class="B"> <a href="#"> <span>依和商城</span> </a> </li>
+                <li class="C"> <a href="#" class="booking">
+                        <div class="img_wrap"></div>
+                        <span>預約</span>
+                    </a></li>
+                <li class="D"> <a href="#"><span>附近</span> </a> </li>
+                <li class="E"> <a href="#"><span>會員中心</span> </a> </li>
+            </ul>
+        </nav>
+    </footer>
+    <!-- 0716修改選單 -->
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"
+        integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    <!-- InstanceBeginEditable name="Scripts" -->
+    <script>
+        $(function () {
+            $(".footer nav ul li").eq(4).addClass("focus");
+        });
+    </script>
+    <!-- InstanceEndEditable -->
+
+</body>
+<!-- InstanceEnd -->
+
+</html>

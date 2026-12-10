@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="clock" width="16" height="16" viewBox="0 0 16 16">
+    <defs>
+        <style>
+            .cls-1{fill:none}
+        </style>
+    </defs>
+    <path id="矩形_13" d="M0 0H16V16H0z" class="cls-1"/>
+    <g id="组_57" transform="translate(3.053 2.996)">
+        <g id="组_56">
+            <path id="路径_37" fill="#c62933" d="M10.375 5.3a4.975 4.975 0 1 0 4.975 4.975A4.983 4.983 0 0 0 10.375 5.3zm.4 5.032a.386.386 0 0 1-.4.4H8.736a.4.4 0 0 1 0-.792H9.98V7.392a.4.4 0 0 1 .792 0v2.94z" transform="translate(-5.4 -5.3)"/>
+        </g>
+    </g>
+    <path id="矩形_14" d="M0 0H16V16H0z" class="cls-1"/>
+</svg>
